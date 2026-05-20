@@ -1,0 +1,100 @@
+{
+  "series": [
+    {
+      "id": 1,
+      "title": "Breaking Bad",
+      "genre": "thriller",
+      "year": 2008,
+      "synopsis": "Un profesor de química con cáncer terminal se convierte en fabricante de metanfetamina para asegurar el futuro de su familia.",
+      "image": "https://image.tmdb.org/t/p/w500/ggFHVNu6YYI5L9pCfOacjizRGt.jpg"
+    },
+    {
+      "id": 2,
+      "title": "The Office",
+      "genre": "comedy",
+      "year": 2005,
+      "synopsis": "La vida cotidiana de los empleados de una oficina de papel, captada en formato de documental.",
+      "image": "https://image.tmdb.org/t/p/w500/qWnJzyZhyy74gjpSjIXWmuk0ifX.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Chernobyl",
+      "genre": "drama",
+      "year": 2019,
+      "synopsis": "La historia real del accidente nuclear de 1986 en la URSS y las personas que arriesgaron todo para contener el desastre.",
+      "image": "https://image.tmdb.org/t/p/w500/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Stranger Things",
+      "genre": "science fiction",
+      "year": 2016,
+      "synopsis": "Un grupo de niños descubre fuerzas sobrenaturales y experimentos secretos del gobierno en su pequeño pueblo de Indiana.",
+      "image": "https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Dark",
+      "genre": "science fiction",
+      "year": 2017,
+      "synopsis": "Cuatro familias de un pueblo alemán quedan atrapadas en un misterio que involucra viajes en el tiempo a través de varias generaciones.",
+      "image": "https://image.tmdb.org/t/p/w500/apbrbWs8M9lyOpJYU5WXrpFbk1Z.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Fleabag",
+      "genre": "comedy",
+      "year": 2016,
+      "synopsis": "Una mujer joven y mordaz navega la vida, las relaciones y el duelo en Londres con una honestidad brutal y mucho humor negro.",
+      "image": "https://www.themoviedb.org/t/p/w600_and_h900_face/27vEYsRKa3eAniwmoccOoluEXQ1.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Mindhunter",
+      "genre": "thriller",
+      "year": 2017,
+      "synopsis": "Dos agentes del FBI en los años 70 entrevistan a asesinos en serie para entender cómo piensan y resolver crímenes sin resolver.",
+      "image": "https://www.themoviedb.org/t/p/w600_and_h900_face/eg2eepJtJeRtCZEUJvIYyb2PnYD.jpg"
+    },
+    {
+      "id": 8,
+      "title": "House M.D.",
+      "genre": "drama",
+      "year": 2004,
+      "synopsis": "Un médico genio pero antisocial lidera un equipo de diagnóstico resolviendo casos clínicos imposibles con métodos poco convencionales.",
+      "image": "https://www.themoviedb.org/t/p/w600_and_h900_face/9YD8o7xuGUymr2ZFisTI0AKewBm.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Severance",
+      "genre": "science fiction",
+      "year": 2022,
+      "synopsis": "Empleados de una empresa se someten a un procedimiento que separa quirúrgicamente sus memorias laborales de las personales.",
+      "image": "https://www.themoviedb.org/t/p/w600_and_h900_face/jGPxTxukXjy04iCGoxveSWLiJCX.jpg"
+    },
+    {
+      "id": 10,
+      "title": "The Bear",
+      "genre": "drama",
+      "year": 2022,
+      "synopsis": "Un chef de alta cocina regresa a Chicago para hacerse cargo del restaurante de sándwiches de su familia tras una tragedia.",
+      "image": "https://image.tmdb.org/t/p/w500/sHFlbKS3WLqMnp9t2ghADIJFnuQ.jpg"
+    },
+    {
+      "id": 11,
+      "title": "What We Do in the Shadows",
+      "genre": "comedy",
+      "year": 2019,
+      "synopsis": "Un grupo de vampiros de siglos de antigüedad intenta adaptarse a la vida moderna en Staten Island, capturado en formato documental.",
+      "image": "https://www.themoviedb.org/t/p/w600_and_h900_face/ofvntTi2bRoJgpfpRPwudG3NPzj.jpg"
+    },
+    {
+      "id": 12,
+      "title": "True Detective",
+      "genre": "thriller",
+      "year": 2014,
+      "synopsis": "Dos detectives de personalidades opuestas investigan durante 17 años un caso de asesinato ritual en el sur de Louisiana.",
+      "image": "https://www.themoviedb.org/t/p/w600_and_h900_face/xZSuQm2KQQKoVKf31HgUWkjAVga.jpg"
+    }
+  ]
+}
