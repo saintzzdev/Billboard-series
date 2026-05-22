@@ -174,8 +174,61 @@ body{
 }
 
 .favorite-container {
-    display: grid;
-    gap: 1rem;
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+/* Compact cards for favorites: thumbnails with title, no large poster card */
+.favorite-container .card {
+    min-height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem;
+    width: auto;
+    border-radius: 0.75rem;
+    box-shadow: none;
+}
+
+.favorite-container .card-poster {
+    min-height: auto;
+    width: 84px;
+    height: 112px;
+    flex: 0 0 84px;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.favorite-container .card-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.favorite-container .card-body {
+    padding: 0;
+    gap: 0.25rem;
+}
+
+.favorite-container .card-title {
+    font-size: 1rem;
+}
+
+.favorite-container .card-synopsis {
+    display: none;
+}
+
+.favorite-container .fav-btn {
+    position: static;
+    width: 2rem;
+    height: 2rem;
+    margin-left: auto;
+    background: transparent;
+    color: #FFD2D2;
 }
 
 @media (max-width: 720px) {

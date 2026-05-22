@@ -28,7 +28,7 @@ const renderSeries = (series) =>{
             <div class="card">
                 <div class="card-poster">
                 <img src="${serie.image}" alt="${serie.title}">
-                <button class="fav-btn" data-id= "${serie.id}">♡</button>
+                <button class="fav-btn" data-id="${serie.id}">♡</button>
             </div>
 
             <div class="card-body">
@@ -63,33 +63,34 @@ categoryBtn.forEach((btn) => {
 
 //config Fav Btn
 
-// billboard.addEventListener('click', function(e){
-//     const favBtn = e.target.closest('.fav-btn');
+billboard.addEventListener('click', (e) => {
+  if (e.target.matches('.fav-btn')) {
+  const btn = e.target;
+  btn.classList.toggle('isFavorite');
+  btn.textContent = btn.classList.contains('isFavorite') ? '♥' : '♡';
+    const id = String(btn.dataset.id);
 
-//     if(!favBtn) return;
+    const serie = series.find(s => String(s.id) === id);
+    if (!serie) return;
 
-//    const id = favBtn.dataset.id;
-
-//     if(favorites.includes(id)){
-//         favorites = favorites.filter((favId) => favId !== id) 
-//     } else {
-//         favorites.push(id);
-//     }
-
-//     console.log(favorites);
-// });
-
-// // RenderFavoritos
-
-// const renderFavoritos = (series) =>{
-//     favContainer.innerHTML = '';
-
-//     const FavSeries = series.filter(serie => favorites.includes(serie.id));
-
-//     FavSeries.forEach((favS) =>{
-//         favContainer.innerHTML += `
-            
-
-//         `
-//     });
-// };
+    if (btn.classList.contains('isFavorite')) {
+      favContainer.innerHTML += `
+        <div class="card" data-id="${serie.id}">
+          <div class="card-poster">
+            <img src="${serie.image}" alt="${serie.title}">
+            <button class="fav-btn" data-id="${serie.id}">♥</button>
+          </div>
+          <div class="card-body">
+            <span class="card-badge">${serie.genre}</span>
+            <div class="card-title">${serie.title}</div>
+            <div class="card-year">${serie.year}</div>
+            <div class="card-synopsis">${serie.synopsis}</div>
+          </div>
+        </div>
+      `;
+    } else {
+      const existing = favContainer.querySelector(`.card[data-id="${serie.id}"]`);
+      if (existing) existing.remove();
+    }
+  }
+});
